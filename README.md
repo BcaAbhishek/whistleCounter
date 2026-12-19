@@ -47,7 +47,7 @@ Whistle Counter is designed to make cooking easier by monitoring cooker sounds a
 
 ### Android APK
 
-1. Visit the [Releases](../../release) section.
+1. Visit the [Releases](sha256:4263c34d9c4e6e86239f9e1b7d2d1c820cbef780f3b08df4d593530b32034540) section.
 2. Download the latest APK.
 3. Install it on your Android device.
 4. Grant microphone permission.
