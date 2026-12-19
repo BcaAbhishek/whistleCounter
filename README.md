@@ -11,7 +11,6 @@ Whistle Counter is designed to make cooking easier by monitoring cooker sounds a
 <img width="72" height="96" alt="Screenshot 2026-12-19 160317" src="https://github.com/user-attachments/assets/cdddc512-b5c5-476a-982c-a57512dc7bf6" />
 
 
-\<p align="center">   \<img src="screenshots/home.png" width="250" alt="Whistle Counter home screen"/> \</p>
 
 ## ✨ Features
 
