@@ -6,11 +6,25 @@ Whistle Counter is designed to make cooking easier by monitoring cooker sounds a
 
 ## 📱 App Preview
 
-<img width="332" height="778" alt="Screenshot 2026-12-19 160408" src="https://github.com/user-attachments/assets/402f2b71-6312-4190-a7da-f3286f224963" />
-<img width="349" height="775" alt="Screenshot 2026-12-19 160329" src="https://github.com/user-attachments/assets/5bde71d6-c5b7-4209-9bc1-63c1856985b4" />
-<img width="72" height="96" alt="Screenshot 2026-12-19 160317" src="https://github.com/user-attachments/assets/cdddc512-b5c5-476a-982c-a57512dc7bf6" />
+\<p align="center">
+&#x20; \<img src="screenshots/home.png" width="250" alt="Whistle Counter home screen"/>
+\</p>
 
+## 📥 Download APK
 
+\<p align="center">   \<a href="[https://github.com/BcaAbhishek/whistleCounter/releases/latest](https://github.com/BcaAbhishek/whistleCounter/releases/latest)">     \<img src="[https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge&logo=android](https://img.shields.io/badge/Download-Android%20APK-brightgreen?style=for-the-badge\&logo=android)" alt="Download Android APK"/>   \</a> \</p>
+
+**Latest Version:** v1.0.0
+
+[⬇️ Download Whistle Counter for Android](https://github.com/BcaAbhishek/whistleCounter/releases/latest)
+
+### APK SHA-256 Checksum
+
+Use this checksum to verify the downloaded APK:
+
+```text
+4263c34d9c4e6e86239f9e1b7d2d1c820cbef780f3b08df4d593530b32034540
+```
 
 ## ✨ Features
 
@@ -47,13 +61,13 @@ Whistle Counter is designed to make cooking easier by monitoring cooker sounds a
 
 ### Android APK
 
-1. Visit the [Releases](sha256:4263c34d9c4e6e86239f9e1b7d2d1c820cbef780f3b08df4d593530b32034540) section.
-2. Download the latest APK.
-3. Install it on your Android device.
-4. Grant microphone permission.
-5. Open the application and press Start.
+1. Download the APK from the Releases section.
+2. Install it on your Android device.
+3. Grant microphone permission.
+4. Open the application.
+5. Press Start to begin detection.
 
-### Run the project locally
+### Run the Project Locally
 
 **Prerequisites:**
 
@@ -133,3 +147,6 @@ whistleCounter/
 ⭐ If you find this project interesting, consider giving the repository a star!
 
 **Built with curiosity and JavaScript.**
+<img width="332" height="778" alt="Screenshot 2026-12-19 160408" src="https://github.com/user-attachments/assets/6d539c70-01ba-463b-a23e-2aedef1c5d0a" />
+<img width="349" height="775" alt="Screenshot 2026-12-19 160329" src="https://github.com/user-attachments/assets/3881dd7c-e171-40e1-b021-c093de6d7876" />
+<img width="72" height="96" alt="Screenshot 2026-12-19 160317" src="https://github.com/user-attachments/assets/fc55470a-96f7-4cc5-a0a0-42f75fad7b2c" />
