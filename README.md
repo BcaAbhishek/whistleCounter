@@ -6,9 +6,10 @@ Whistle Counter is designed to make cooking easier by monitoring cooker sounds a
 
 ## 📱 App Preview
 
-\<p align="center">
-&#x20; \<img src="screenshots/home.png" width="250" alt="Whistle Counter home screen"/>
-\</p>
+<img width="349" height="775" alt="Screenshot 2026-12-19 160329" src="https://github.com/user-attachments/assets/0dd02195-8bcd-4a3c-ab9a-1a2fa63e7c23" />
+<img width="72" height="96" alt="Screenshot 2026-12-19 160317" src="https://github.com/user-attachments/assets/8c17012c-8135-474<img width="332" height="778" alt="Screenshot 2026-12-19 160408" src="https://github.com/user-attachments/assets/d16fe74e-bb81-4403-b8ce-65a8b2f58aa8" />
+6-95c7-9fc8abfd677a" />
+
 
 ## 📥 Download APK
 
