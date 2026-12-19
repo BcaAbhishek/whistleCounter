@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">whistle Counter</string>
+    <string name="title_activity_main">whistle Counter</string>
+    <string name="package_name">com.abhi.whistlecounter</string>
+    <string name="custom_url_scheme">com.abhi.whistlecounter</string>
+</resources>

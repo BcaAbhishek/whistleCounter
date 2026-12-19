@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101114">
+    <title>Whistle Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+<div class="counter-card">
+    <p>WHISTLES DETECTED</p>
+
+    <h2 id="count">0</h2>
+
+    <p id="status">Microphone is inactive</p>
+
+    <div class="meter">
+        <div id="level"></div>
+    </div>
+
+    <p class="frequency-info">
+        Dominant frequency:
+        <span id="frequency">-- Hz</span>
+    </p>
+
+    <button id="startBtn">Start Listening</button>
+    <button id="stopBtn" disabled>Stop Listening</button>
+    <button id="resetBtn" class="reset-btn">Reset Counter</button>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
